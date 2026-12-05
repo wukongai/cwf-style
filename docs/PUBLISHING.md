@@ -1,6 +1,6 @@
 # cwf-style 发布与使用命令手册
 
-> 当前仓库：[`wukongai/cwf-style`](https://github.com/wukongai/cwf-style)。`main` 已发布，当前版本为 `0.1.1`。
+> 当前仓库：[`wukongai/cwf-style`](https://github.com/wukongai/cwf-style)。当前版本为 `0.2.0`。
 
 ## 普通用户安装
 

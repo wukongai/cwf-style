@@ -1,5 +1,5 @@
 name: cwf-style-distillation
-version: 0.1.1
+version: 0.2.0
 kind: prompt
 scope: direct/manual
 inputs: [source_materials, author_or_person, genre, purpose, authorization_scope]

@@ -1,0 +1,28 @@
+{
+  "schema_version": "cwf-personal-style-library/v1",
+  "library_id": "synthetic-style-library-example",
+  "updated_at": "2026-12-05",
+  "default_policy": "explicit_selection_or_none",
+  "entries": [
+    {
+      "profile_id": "synthetic-creator-ai-longform",
+      "display_name": "合成示例·AI专业长文适配",
+      "version": "v1",
+      "mode": "personal",
+      "status": "confirmed",
+      "applicable_genres": ["AI专业长文", "公众号长文"],
+      "target_templates_compatibility": {
+        "compatible": ["深度解读-v1", "Skill讲解-v1", "技术专业引流-v1"],
+        "incompatible": ["朋友圈短文-v1"],
+        "notes": "合成结构示例，用于展示13项必填索引字段及与长文模板的兼容标注。"
+      },
+      "profile_path": "00 索引与档案/synthetic-creator-ai-longform-v1.profile.json",
+      "expression_path": "00 索引与档案/synthetic-creator-ai-longform-v1.expression.json",
+      "content_sha256": "2d919f003cd96941b51a21f4f7464e646f8297e7fb256fee1133c9adf96033ff",
+      "expression_sha256": "6a5432fef55c004713098a9bd1e904480595b066a71cf0b512e6b494d44142df",
+      "summary": "先落具体卡点再拆机制，平视同行说边界，用日常类比译术语。",
+      "transfer_redlines": ["禁止将读书随笔的抒情铺陈直接迁入AI专业长文模板。"],
+      "limitations": ["合成示例文件，仅供Schema与CLI演示，不代表真实作者语料或文风效果。"]
+    }
+  ]
+}

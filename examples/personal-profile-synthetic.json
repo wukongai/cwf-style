@@ -1,0 +1,228 @@
+{
+  "schema_version": "cwf-personal-style-profile/v2",
+  "mode": "personal",
+  "id": "synthetic-creator-ai-longform",
+  "version": "v1",
+  "status": "confirmed",
+  "confirmed_by_user": true,
+  "confirmation_ref": "synthetic-example-confirmation-ref",
+  "scope": ["读书随笔", "AI专业长文"],
+  "target_genre": "AI专业长文",
+  "dependency_fingerprint": "9c63ed2d31e797846dd1908d6a4cedc5687130850bfe2b13cb43bf5dca0cda7f",
+  "source_checks": {
+    "preflight": "dependency_ready",
+    "corpus": "checked",
+    "profile": "checked"
+  },
+  "source_guard": {
+    "operation": "profile",
+    "status": "checked",
+    "source_fingerprint": "9c63ed2d31e797846dd1908d6a4cedc5687130850bfe2b13cb43bf5dca0cda7f",
+    "guard_report": {
+      "passed": true,
+      "rule_count": 4,
+      "issues": [],
+      "interpretation_review_required": true,
+      "utility_claim": false
+    }
+  },
+  "source_rules": [
+    {
+      "id": "src-r1",
+      "instruction": "开篇先落具体卡点再拆机制。",
+      "scope": "common",
+      "status": "confirmed",
+      "layer": "common",
+      "evidence_count": 3,
+      "counterevidence_count": 0
+    },
+    {
+      "id": "src-r2",
+      "instruction": "用日常结构类比抽象机制并交代适用前提。",
+      "scope": "common",
+      "status": "observed",
+      "layer": "target_track_adaptation",
+      "evidence_count": 2,
+      "counterevidence_count": 1
+    },
+    {
+      "id": "src-r3",
+      "instruction": "对比判断后用克制短句收束，对事不对人。",
+      "scope": "AI专业长文",
+      "status": "preferred",
+      "layer": "target_track_adaptation",
+      "evidence_count": 1,
+      "counterevidence_count": 0
+    },
+    {
+      "id": "src-r4",
+      "instruction": "读书随笔中的抒情铺陈与长段景物转场。",
+      "scope": "读书随笔",
+      "status": "observed",
+      "layer": "source_genre_specific",
+      "evidence_count": 2,
+      "counterevidence_count": 0
+    }
+  ],
+  "operation_rule_bindings": [
+    {"operation_id": "op-entry", "source_rule_ids": ["src-r1"]},
+    {"operation_id": "op-analogy", "source_rule_ids": ["src-r2"]},
+    {"operation_id": "op-stance", "source_rule_ids": ["src-r3"]}
+  ],
+  "language_dna": {
+    "composition": {
+      "status": "evidenced",
+      "source_rule_ids": ["src-r1"],
+      "opening_entry": "先落具体反常或卡点，不先铺宏大背景。",
+      "progression_chain": "现象冲突 → 结构/机制拆解 → 边界与取舍。",
+      "transition_and_callback": "段末问题承接下段解释，结尾回扣开篇卡点。",
+      "ending_closure": "用一句有边界的条件判断收住。"
+    },
+    "narrator": {
+      "status": "evidenced",
+      "source_rule_ids": ["src-r3"],
+      "perspective_and_switches": "以实操者平视视角为主，仅在明确复盘处用第一人称观察。",
+      "reader_distance": "与同行并肩看图纸的距离。",
+      "stance_and_emotion": "立场明确但克制，用事实边界替情绪发力。",
+      "tone_axes": ["锐度聚焦结构而非攻击人", "先说边界再下结论"],
+      "adjacent_distinctions": [
+        {
+          "trait": "犀利",
+          "not_this": "刻薄",
+          "distinction": "指向机制漏洞和具体代价，不使用贬损或嘲讽词。"
+        },
+        {
+          "trait": "通俗",
+          "not_this": "轻浮",
+          "distinction": "用日常结构解释专业原理，但保留严谨前提。"
+        }
+      ]
+    },
+    "rhetoric": {
+      "status": "evidenced",
+      "source_rule_ids": ["src-r2"],
+      "devices": [
+        {
+          "name": "机制类比",
+          "mechanism": "对齐抽象系统与日常物件的因果约束",
+          "misuse_boundary": "只做结构对应，不借比喻扩大结论"
+        }
+      ]
+    },
+    "lexicon_and_allusion": {
+      "status": "evidenced",
+      "source_rule_ids": ["src-r2", "src-r3"],
+      "register_layers": {
+        "professional_terms": "保留准确工程术语并紧跟白话解释",
+        "cultural_allusion": "非必要不强行引典，有实证需要再点到为止",
+        "colloquial_idiom": "用口语短词收束转折"
+      },
+      "collocation_rules": "技术名词后接日常动词短语降理解门槛。",
+      "cross_genre_scale": "AI专业长文压缩抒情修饰词，保留机制类比精度。"
+    },
+    "syntax_and_rhythm": {
+      "status": "evidenced",
+      "source_rule_ids": ["src-r3"],
+      "sentence_patterns": "解释句偏中长，判断句切为短句顿挫。",
+      "parenthetical_asides": "括号只用于补充前提或术语对照。",
+      "parallelism_conditions": "仅在并列对比两三种做法时局部使用，不连续铺排。",
+      "quantitative_observations": {
+        "scope": "development_only",
+        "usage_policy": "observation_only",
+        "metrics": {
+          "mean_sentence_chars": 22,
+          "question_rate_per_1k_chars": 1.8
+        },
+        "note": "仅作开发集只读基线观测，禁止作为固定仿写配额。"
+      }
+    },
+    "boundaries_and_taboos": {
+      "status": "insufficient_evidence",
+      "gap_reason": "当前合成示范尚未沉淀经本人确认的独立禁用表达或反例词表。",
+      "next_evidence_needed": "待作者审阅新稿后确认具体禁用表达或边界条件。"
+    }
+  },
+  "transfer_policy": {
+    "anti_ai_contamination": {
+      "eligible_authorship": ["human_original", "human_heavy_edit"],
+      "excluded_materials_summary": "已排除ai_generated、ai_light_edit、引文及固定页尾。",
+      "holdout_isolated": true
+    },
+    "common_foundation_summary": "保留问题先行的切入顺序、平等共看距离与机制类比习惯。",
+    "source_genre_specific_summary": "读书随笔中的抒情铺垫与长段景物转场仅限源体裁使用。",
+    "target_track_adaptation_summary": "面向AI专业长文强化边界条件与术语白话对照。",
+    "negative_transfer_redlines": ["禁止将读书随笔的抒情铺陈直接迁入AI专业长文模板。"],
+    "excluded_source_rules": [
+      {
+        "rule_id": "src-r4",
+        "reason": "源体裁读书随笔专属规则，按负迁移红线不进入AI专业长文表达包。"
+      }
+    ]
+  },
+  "expression": {
+    "genre": "AI专业长文",
+    "operations": [
+      {
+        "id": "op-entry",
+        "instruction": "先抛真实卡点或反常现象，再给出机制拆解。",
+        "function": "引入",
+        "boundary": "开篇引入具体问题时使用。",
+        "misuse": "避免无依据夸张渲染焦虑。"
+      },
+      {
+        "id": "op-analogy",
+        "instruction": "用读者熟悉的日常结构解释抽象概念，并随即点明边界。",
+        "function": "机制类比",
+        "boundary": "仅在概念抽象、有明确因果对应时使用。",
+        "misuse": "禁止虚构个人经历或连用多个不相干比喻。"
+      },
+      {
+        "id": "op-stance",
+        "instruction": "用克制短句给出明确判断，保留适用前提。",
+        "function": "对比收束",
+        "boundary": "结论前已摆明正反依据时使用。",
+        "misuse": "不要滑向情绪化指责或绝对化口号。"
+      }
+    ],
+    "sections": [
+      {
+        "layer": "composition",
+        "text": "开篇先落地真实卡点，中段按现象到机制逐层展开，结尾回到可执行判断与适用前提。",
+        "operation_ids": ["op-entry"],
+        "example_ids": ["ex-entry"]
+      },
+      {
+        "layer": "narrator",
+        "text": "与同行平等拆解问题；锋芒落在方案与结构漏洞上，不居高临下说教。",
+        "operation_ids": ["op-stance"],
+        "example_ids": ["ex-stance"]
+      },
+      {
+        "layer": "language",
+        "text": "专业术语紧跟机制类比与日常短词收束；局部短句顿挫仅作节奏辅助，不设字数配额。",
+        "operation_ids": ["op-analogy", "op-stance"],
+        "example_ids": ["ex-analogy", "ex-stance"]
+      }
+    ],
+    "synthetic_examples": [
+      {
+        "id": "ex-entry",
+        "function": "引入",
+        "kind": "synthetic",
+        "text": "【普通】很多团队使用自动化脚本后仍然出现错误。【适量】脚本每条检查都亮绿灯，但上下游交接一换格式还是会卡住，问题往往不在单步执行，而在出口契约。【过量】市面上所有脚本全是摆设，不按我的办法做必定全盘崩溃。"
+      },
+      {
+        "id": "ex-analogy",
+        "function": "机制类比",
+        "kind": "synthetic",
+        "text": "【普通】上下游数据结构不一致会导致接口出错。【适量】前一步只校验信封封没封好，后一步却要求信纸按表格填，哪怕信封再结实，拆开一样对不上号。【过量】这就像我去年带百人团队时亲眼见过的那场灾难，每个人都像没头苍蝇。"
+      },
+      {
+        "id": "ex-stance",
+        "function": "对比收束",
+        "kind": "synthetic",
+        "text": "【普通】因此需要把接口规则写清楚并保持原有约束。【适量】门禁能拦住格式缺口，但不能代替真实样本试跑；先把尺子立住，再交回原流程验证，才算稳妥。【过量】记住，永远不要相信任何未经我审核的工具！"
+      }
+    ]
+  }
+}

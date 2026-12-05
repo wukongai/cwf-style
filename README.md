@@ -2,7 +2,7 @@
 
 独立的文风工具仓库：把**文风蒸馏**和**文章改写**拆成两个 Skill，并通过同一个文风库交接。
 
-本仓库与 CWF 总工程分开维护，可以单独发布、安装和升级。远程仓库：[wukongai/cwf-style](https://github.com/wukongai/cwf-style)。当前 `main` 已发布，版本为 `0.1.1`。
+本仓库与 CWF 总工程分开维护，可以单独发布、安装和升级。远程仓库：[wukongai/cwf-style](https://github.com/wukongai/cwf-style)。当前发布版本为 `0.2.0`（同步 `cwf-personal-writing-style` v0.5.0 的 6 维语言 DNA、防 AI 污染与跨体裁分层、三档对照示范及个人文风库索引合同）。
 
 ## 仓库内容
 
@@ -46,6 +46,8 @@ library/ 文风库
 ~~~bash
 PYTHONPATH=. python3 -B -m unittest discover -s tests -p 'test_*.py'
 PYTHONPATH=. python3 -B -m shared.cli library list --index library/index.json
+PYTHONPATH=. python3 -B -m shared.cli distill validate-personal --profile examples/personal-profile-synthetic.json
+PYTHONPATH=. python3 -B -m shared.cli library validate-personal --index examples/personal-style-library-index-synthetic.json
 git diff --check
 git status --short
 ~~~
@@ -72,4 +74,4 @@ WorkBuddy 用户请按 [WorkBuddy 安装与验证](docs/WORKBUDDY.md) 操作。�
 
 ## 当前状态
 
-这是 `0.1.1` 发布版本。远程克隆、11 项回归测试、两个 Skill 的 Codex 安装和 WorkBuddy 用户目录安装检查已验证通过；真实文风效果仍需按具体文风和题材继续评估。
+这是 `0.2.0` 版本：保留既有 `cwf-style-distillation` / `cwf-article-rewrite` 双 Skill 与公共文风库兼容，并新增 `cwf-personal-style-profile/v2`（6 维语言 DNA、防 AI 污染、跨体裁分层与三档对照示范）和 `cwf-personal-style-library/v1`（13 字段个人文风库索引与路径防逃逸校验）的确定性合同与测试；真实文风效果仍需按具体文风和题材继续评估（`utility_claim: false`）。
